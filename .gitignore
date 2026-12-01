@@ -1,0 +1,22 @@
+# Results, loot and target data: keep local only
+*.txt
+!requirements.txt
+!**/wordlists/*.txt
+!passwords.txt
+!usernames.txt
+!pincode.txt
+*_report.md
+sitemap_*
+extracted_credentials*
+ingehack/build/
+ingehack/ehhehe
+hyper v kali/
+rootme/
+linenum/
+crawler.py
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
